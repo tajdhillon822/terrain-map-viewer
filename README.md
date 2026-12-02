@@ -2,7 +2,7 @@
 
 A Windows Forms app that loads a terrain map from a CSV file, validates every line, reports the lines it rejects, and draws the result on a 26 x 50 tile grid colour-coded by terrain type. Originally written for a university programming exercise.
 
-![Terrain Map Viewer demo](docs/animation.gif)
+![Terrain Map Viewer demo](docs/Animation.gif)
 
 ## What It Does
 
