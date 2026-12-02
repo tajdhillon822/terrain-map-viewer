@@ -27,13 +27,9 @@ A Windows Forms app that loads a terrain map from a CSV file, validates every li
 
 1. Open `PracticalTest3.sln` in Visual Studio
 2. Press **F5** to build and run
-3. Click **Open** and choose a map from the `sample-maps` folder
+3. Click **Open File** and choose a map from the `sample-maps` folder
 
 This is a classic .NET Framework project, so `dotnet run` is not supported.
-
-## Troubleshooting
-
-If Visual Studio reports `Couldn't process file Form1.resx ... mark of the web`, the project was downloaded as a ZIP. Right-click the ZIP, choose **Properties**, tick **Unblock**, click OK, then extract it again. Cloning with `git clone` avoids the problem.
 
 ## CSV Format
 

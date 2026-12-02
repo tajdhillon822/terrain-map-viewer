@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+
+# Build output
+bin/
+obj/
+
+# Misc
+*.log
+Thumbs.db
