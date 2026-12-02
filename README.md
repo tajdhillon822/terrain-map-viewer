@@ -2,9 +2,7 @@
 
 A Windows Forms app that loads a terrain map from a CSV file, validates every line, reports the lines it rejects, and draws the result on a 26 x 50 tile grid colour-coded by terrain type. Originally written for a university programming exercise.
 
-![LargeMap.csv loaded in the viewer](docs/reference-largemap.jpg)
-
-*Reference output for `LargeMap.csv`: the map on the left, the loaded tiles listed on the right.*
+![Terrain Map Viewer demo](docs/demo.gif)
 
 ## What It Does
 
@@ -27,9 +25,13 @@ A Windows Forms app that loads a terrain map from a CSV file, validates every li
 
 1. Open `PracticalTest3.sln` in Visual Studio
 2. Press **F5** to build and run
-3. Click **Open File** and choose a map from the `sample-maps` folder
+3. Click **Open** and choose a map from the `sample-maps` folder
 
 This is a classic .NET Framework project, so `dotnet run` is not supported.
+
+## Troubleshooting
+
+If Visual Studio reports `Couldn't process file Form1.resx ... mark of the web`, the project was downloaded as a ZIP. Right-click the ZIP, choose **Properties**, tick **Unblock**, click OK, then extract it again. Cloning with `git clone` avoids the problem.
 
 ## CSV Format
 
@@ -58,10 +60,6 @@ A line is rejected, with a message, if it has the wrong number of fields, a bad 
 | `BadMap.csv` | Deliberately broken data | 90 tiles loaded, 7 lines rejected, sum 7720 |
 
 The 7 rejected lines in `BadMap.csv` show each kind of error: a missing column, missing fields, extra fields, a row that is not a number (`1T`) and a value that is not a number (`AA`).
-
-![BadMap.csv loaded in the viewer](docs/reference-badmap.jpg)
-
-*Reference output for `BadMap.csv`: tiles with bad data are missing from the map.*
 
 ## Project Structure
 
